@@ -3,7 +3,14 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import path from 'node:path'
 
-import siteConfiguration from './.figma/make/site.json'
+// 사이트 메타 설정 (원래 .figma/make/site.json에 있던 내용을 인라인으로 옮김 — 숨김 폴더 의존 제거)
+const siteConfiguration = {
+  title: 'Codeit Vendit Design System',
+  description:
+    'Interactive calendar that dynamically updates day states on click or hover, enhancing user engagement and event tracking with seamless JSON integration.',
+  language: 'ko',
+  robots: { index: false },
+}
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
